@@ -1,0 +1,10 @@
+title: Lernen in kleinen Schritten
+description: Unterrichtsideen und Informatik verständlich erklärt.
+markdown: kramdown
+permalink: /:categories/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: default
