@@ -19,3 +19,12 @@ Wie finden wir die drei Zahlen, die in einer Folge am häufigsten vorkommen? Wir
 {% for post in posts %}
 - [{{ post.title }}]({{ post.url | relative_url }})
 {% endfor %}
+
+{% assign weitere_beitraege = site.posts | where_exp: 'post', "post.series != 'drei-haeufigste-zahlen'" %}
+{% if weitere_beitraege.size > 0 %}
+## Weitere Beiträge
+
+{% for post in weitere_beitraege %}
+- [{{ post.title }}]({{ post.url | relative_url }})
+{% endfor %}
+{% endif %}
