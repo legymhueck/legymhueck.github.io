@@ -1,8 +1,30 @@
 :root {
   color-scheme: light;
   font-family: system-ui, sans-serif;
-  color: #24292f;
-  background: #f5f7fb;
+  --background: #f5f7fb;
+  --surface: #fff;
+  --text: #24292f;
+  --border: #cbd6e1;
+  --link: #0757a6;
+  --muted-surface: #f0f3f6;
+  --expanded-surface: #f7faff;
+  color: var(--text);
+  background: var(--background);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #10161f;
+  --surface: #1b2532;
+  --text: #edf2f7;
+  --border: #53667c;
+  --link: #9dcaff;
+  --muted-surface: #293747;
+  --expanded-surface: #243444;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
@@ -11,24 +33,40 @@ body {
 }
 
 .site-header {
-  background: #fff;
-  border-bottom: 1px solid #d6dde5;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
   padding: 1rem 1.5rem;
 }
 
 .site-header div {
-  max-width: 820px;
+  max-width: 1600px;
   margin: auto;
   font-weight: 650;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+}
+
+.theme-toggle {
+  padding: .5rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: .4rem;
+  background: var(--muted-surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
 }
 
 main {
-  max-width: 760px;
+  width: min(94%, 1600px);
   margin: 2rem auto;
   padding: 2rem 2.5rem;
-  background: #fff;
-  border: 1px solid #d6dde5;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: .75rem;
+  overflow-wrap: anywhere;
 }
 
 h1,
@@ -46,14 +84,14 @@ h2 {
 }
 
 a {
-  color: #0757a6;
+  color: var(--link);
 }
 
 pre {
   overflow-x: auto;
   padding: 1rem;
   border-radius: .5rem;
-  background: #f0f3f6;
+  background: var(--muted-surface);
   line-height: 1.5;
 }
 
@@ -63,14 +101,14 @@ code {
 }
 
 details {
-  border: 1px solid #cbd6e1;
+  border: 1px solid var(--border);
   border-radius: .5rem;
   margin: .75rem 0;
   padding: .8rem 1rem;
 }
 
 details[open] {
-  background: #f7faff;
+  background: var(--expanded-surface);
 }
 
 summary {
@@ -87,16 +125,17 @@ table {
 th,
 td {
   padding: .45rem .8rem;
-  border: 1px solid #cbd6e1;
+  border: 1px solid var(--border);
 }
 
 th {
-  background: #f0f3f6;
+  background: var(--muted-surface);
   text-align: left;
 }
 
 @media (max-width: 600px) {
   main {
+    width: 100%;
     margin: 0;
     padding: 1.25rem;
     border: 0;

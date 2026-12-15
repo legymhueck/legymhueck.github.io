@@ -13,6 +13,8 @@ Die Texte stehen als Markdown-Dateien in `_posts/`. Sie können zum Beispiel mit
 
 Änderungen auf dem Branch `main` sind **öffentlich**, sobald GitHub Pages sie gebaut hat. Entwürfe deshalb nicht dorthin hochladen, bevor sie veröffentlicht werden sollen. Ins öffentliche Repository gehören nur Inhalte und Medien, die veröffentlicht werden dürfen.
 
+Die Webseite übernimmt zunächst die Hell-Dunkel-Einstellung des Geräts. Über den Knopf oben lässt sie sich umschalten; die Auswahl wird im Browser gespeichert.
+
 Neue Beiträge benötigen einen Dateinamen der Form `JJJJ-MM-TT-titel.md` und am Anfang mindestens:
 
 ```yaml

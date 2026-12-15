@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} – {{ site.title | escape }}</title>
   <meta name="description" content="{{ site.description | escape }}">
+  <script src="{{ '/assets/theme.js' | relative_url }}"></script>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
-    <div><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></div>
+    <div>
+      <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" hidden>Dunkler Modus</button>
+    </div>
   </header>
   <main>
     {{ content }}
