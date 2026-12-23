@@ -2,6 +2,12 @@
 
 Die Webseite liegt unter <https://legymhueck.github.io/>. Dieses Repository und seine Inhalte sind **öffentlich**. Das Repository `unterricht` bleibt davon getrennt und privat.
 
+## Lizenzierung
+
+Die originalen Artikel und schriftlichen Lerninhalte stehen unter CC BY 4.0
+(siehe [LICENSE-CONTENT](LICENSE-CONTENT)). Der originale CSS-, JavaScript-
+und HTML-Vorlagencode steht unter MIT (siehe [LICENSE-CODE](LICENSE-CODE)).
+
 ## Einmalig: Auf NixOS klonen
 
 Öffne ein Terminal. Die folgenden Befehle legen eine eigene Kopie neben deinem Unterrichts-Repository an:
